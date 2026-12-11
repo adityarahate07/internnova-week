@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5 - Semantic HTML5 Layout</title>
+</head>
+<body>
+    <!-- Page Header -->
+    <header>
+        <h1>TechPulse Web Journal</h1>
+        <p>Exploring Modern Web Standards and Clean Architecture</p>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#articles">Articles</a></li>
+                <li><a href="#guidelines">Best Practices</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Section 1: Featured Articles -->
+        <section id="articles">
+            <h2>Latest Web Engineering Articles</h2>
+
+            <article>
+                <h3>Why Semantic HTML5 Matters for Accessibility</h3>
+                <p><small>Published on December 11, 2026</small></p>
+                <p>
+                    Semantic tags like <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, and 
+                    <code>&lt;article&gt;</code> give structural meaning to web content. Screen readers and search engine 
+                    crawlers rely on these landmarks to navigate pages accurately.
+                </p>
+            </article>
+
+            <article>
+                <h3>Structuring Forms Without JavaScript</h3>
+                <p><small>Published on December 10, 2026</small></p>
+                <p>
+                    Native HTML5 input attributes such as <code>required</code>, <code>type="email"</code>, and 
+                    <code>pattern</code> provide built-in client-side validation before any script runs.
+                </p>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- Section 2: Guidelines -->
+        <section id="guidelines">
+            <h2>Core Markup Principles</h2>
+            <ul>
+                <li>Use a single <code>&lt;main&gt;</code> element per page for primary content.</li>
+                <li>Wrap standalone, reusable content blocks inside <code>&lt;article&gt;</code> tags.</li>
+                <li>Group thematic content sections with descriptive headings inside <code>&lt;section&gt;</code> tags.</li>
+            </ul>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Page Footer -->
+    <footer id="contact">
+        <p>&copy; 2026 Aditya Rahate | Web Development Internship - Week 1</p>
+        <p>Contact: <a href="mailto:aditya.rahate@example.com">aditya.rahate@example.com</a></p>
+    </footer>
+</body>
+</html>

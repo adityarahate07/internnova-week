@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 - Links, Images, Lists & Tables</title>
+</head>
+<body>
+    <h1>HTML Links, Media, Lists, and Tables</h1>
+
+    <!-- Internal & External Hyperlinks -->
+    <h2>1. Hyperlinks</h2>
+    <p>
+        <a href="#course-table">Jump to Course Schedule Table (Internal Link)</a> | 
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer">MDN HTML Documentation (External Link)</a>
+    </p>
+
+    <hr>
+
+    <!-- Image with Alternate Text -->
+    <h2>2. Image with Alt Text</h2>
+    <img src="sample-image.jpg" alt="Web Development Workspace Illustration" width="400" height="250">
+
+    <hr>
+
+    <!-- Ordered, Unordered, and Nested Lists -->
+    <h2>3. HTML Lists</h2>
+
+    <h3>Ordered List (Steps to Build a Webpage)</h3>
+    <ol>
+        <li>Plan the document structure</li>
+        <li>Write semantic HTML5 markup</li>
+        <li>Test the page in a web browser</li>
+        <li>Validate markup and package files</li>
+    </ol>
+
+    <h3>Unordered & Nested List (Web Technologies)</h3>
+    <ul>
+        <li>Frontend Fundamentals
+            <ul>
+                <li>HTML5 (Structure)</li>
+                <li>CSS3 (Presentation)</li>
+                <li>JavaScript (Interactivity)</li>
+            </ul>
+        </li>
+        <li>Backend & Databases
+            <ul>
+                <li>Node.js & Express</li>
+                <li>SQL & NoSQL Databases</li>
+            </ul>
+        </li>
+    </ul>
+
+    <hr>
+
+    <!-- Table with Rows, Columns & Headings -->
+    <h2 id="course-table">4. Internship Weekly Schedule Table</h2>
+    <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>Topic</th>
+                <th>Deliverable</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Day 1</td>
+                <td>HTML Document Structure</td>
+                <td>task1_structure.html</td>
+                <td>15</td>
+            </tr>
+            <tr>
+                <td>Day 2</td>
+                <td>Text Formatting & Basic Elements</td>
+                <td>task2_formatting.html</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Day 3</td>
+                <td>Links, Images, Lists & Tables</td>
+                <td>task3_media_tables.html</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Day 4</td>
+                <td>HTML Forms</td>
+                <td>task4_registration_form.html</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>Day 5</td>
+                <td>Semantic HTML</td>
+                <td>task5_semantic.html</td>
+                <td>10</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

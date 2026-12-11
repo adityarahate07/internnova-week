@@ -1,0 +1,10 @@
+Week 1 Reflection & Learning - HTML5 Fundamentals
+Submitted by: Aditya Dattatray Rahate
+
+During Week 1 of the web development internship, I learned how HTML5 serves as the structural backbone of every webpage. Starting from the standard document boilerplate (<!DOCTYPE html>, <head>, meta viewport tags, and <body>), I practiced formatting text, organizing structured data with nested lists and tables, embedding accessible images, and building interactive forms using native input validation attributes.
+
+The most challenging topic was structuring complex forms with proper <label> associations, grouped radio buttons, checkboxes, and validation constraints without relying on JavaScript. Ensuring clean indentation and matching every opening and closing tag across larger files also required careful attention.
+
+I enjoyed working with Semantic HTML5 (<header>, <nav>, <main>, <section>, <article>, and <footer>) the most. Replacing generic containers with meaningful tags makes the source code self-documenting, improves search engine indexing, and supports assistive technologies like screen readers.
+
+Mastering pure HTML5 gives me a strong foundation before layering CSS3 for visual layout and JavaScript for dynamic behavior. Clean, well-structured markup ensures that styling and scripting remain predictable, maintainable, and accessible across devices.
